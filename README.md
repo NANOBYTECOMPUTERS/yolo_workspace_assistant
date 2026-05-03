@@ -4,7 +4,7 @@ Use the Tkinter assistant to turn an image folder into an Ultralytics YOLO
 dataset with pseudo-labels from an existing detector:
 
 ```powershell
-python training/yolo_workspace_assistant.py
+python yolo_workspace_assistant.py
 ```
 
 The assistant creates `images/train`, `images/val`, `images/test`,
